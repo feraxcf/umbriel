@@ -1,0 +1,61 @@
+# Personal keybinds (migrated from niri/binds/self.kdl)
+
+[keybinds]
+"Pause" = { action = "overview-toggle", repeat = false }
+
+"Mod+Left" = "window-focus-or-output-left"
+"Mod+Right" = "window-focus-or-output-right"
+
+"Mod+Down" = "workspace-next"
+"Mod+Up" = "workspace-previous"
+"Mod+Ctrl+Down" = "column-move-to-workspace-next"
+"Mod+Ctrl+Up" = "column-move-to-workspace-previous"
+
+# Monitors
+"Mod+Alt+Left" = "output-focus-left"
+"Mod+Alt+Down" = "output-focus-down"
+"Mod+Alt+Up" = "output-focus-up"
+"Mod+Alt+Right" = "output-focus-right"
+
+"Mod+Alt+Ctrl+Left" = "column-move-to-output-left"
+"Mod+Alt+Ctrl+Down" = "column-move-to-output-down"
+"Mod+Alt+Ctrl+Up" = "column-move-to-output-up"
+"Mod+Alt+Ctrl+Right" = "column-move-to-output-right"
+
+# Applications
+"Mod+Z" = { action = "spawn zed", repeat = false }
+"Mod+B" = { action = "spawn ~/.config/umbriel/scripts/open-program.sh zen-browser || flatpak run app.zen_browser.zen", repeat = false }
+"Mod+N" = { action = "spawn xdg-open ~", repeat = false }
+"Mod+C" = { action = "spawn ~/.config/umbriel/scripts/open-program.sh materialgram || flatpak run org.telegram.desktop", repeat = false }
+"Mod+M" = { action = "spawn ~/.config/umbriel/scripts/open-program.sh youtube-music", repeat = false }
+
+# Per-app volume
+"Shift+XF86AudioRaiseVolume" = "spawn ~/.config/umbriel/scripts/volume.sh +"
+"Shift+XF86AudioLowerVolume" = "spawn ~/.config/umbriel/scripts/volume.sh -"
+
+"XF86Cut" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+"XF86Favorites" = { action = "spawn ~/.config/umbriel/scripts/toggle_screen.sh", repeat = false }
+
+# Force-kill focused window (native Umbriel action!)
+"Mod+K" = { action = "window-kill", repeat = false }
+
+# Media controls (work while locked)
+"Mod+Alt+K" = { action = "spawn playerctl play-pause", allow_when_locked = true, repeat = false }
+"Mod+Alt+L" = { action = "spawn playerctl position 10+", allow_when_locked = true }
+"Mod+Alt+J" = { action = "spawn playerctl position 10-", allow_when_locked = true }
+"Mod+Alt+M" = { action = "spawn wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle", allow_when_locked = true, repeat = false }
+"Mod+Alt+N" = { action = "spawn playerctl previous", allow_when_locked = true }
+"Mod+Alt+P" = { action = "spawn playerctl next", allow_when_locked = true }
+
+# Color picker
+"Mod+Print" = { action = "spawn pixelkit color-picker", repeat = false }
+"Mod+XF86Cut" = { action = "spawn pixelkit color-picker", repeat = false }
+
+# Focused window info notification + copy
+"Mod+Scroll_Lock" = { action = "spawn ~/.config/umbriel/scripts/window-info.sh", repeat = false }
+
+# Borderless / gapless maximize (closest equivalent to niri toggle-windowed-fullscreen)
+"Mod+Shift+F" = { action = "window-toggle-maximize-to-edges", repeat = false }
+
+"Mod+Shift+S" = { action = "spawn noctalia msg screenshot-region", repeat = false }
+"Mod+G" = "window-set-primary-extent 0.666"

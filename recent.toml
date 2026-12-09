@@ -1,0 +1,14 @@
+# Recent windows / window switcher keybinds
+# Umbriel does not have niri's built-in `recent-windows` switcher overlay,
+# so Alt+Tab / Mod+Tab use Noctalia's window switcher or Umbriel's layout focus actions.
+
+[keybinds]
+"Alt+Tab" = { action = "spawn noctalia msg window-switcher", repeat = false }
+"Alt+Shift+Tab" = "window-focus-previous"
+"Alt+grave" = "window-focus-next"
+"Alt+Shift+grave" = "window-focus-previous"
+
+"Mod+Tab" = { action = "spawn noctalia msg window-switcher", repeat = false }
+"Mod+Shift+Tab" = "window-focus-previous"
+"Mod+grave" = "window-focus-next"
+"Mod+Shift+grave" = "window-focus-previous"

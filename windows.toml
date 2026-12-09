@@ -1,0 +1,163 @@
+# Window and layer rules
+# Rules combine in order; later matching rules override earlier values.
+
+# Noctalia helper windows (from Umbriel defaults)
+[[window_rule]]
+match.app_id = "^dev\\.noctalia\\.Noctalia$"
+default_floating = true
+default_floating_size_px = { width = 1020, height = 900 }
+
+[[window_rule]]
+match.app_id = "^dev\\.noctalia\\.UmbrielSharePicker$"
+default_floating = true
+default_floating_size_px = { width = 800, height = 600 }
+
+# Comfortable mobile factor
+[[window_rule]]
+match.app_id = [
+    "^com\\.github\\.th_ch\\.youtube_music$",
+    "^com\\.seafile\\.seafile-applet$",
+    "^org\\.telegram\\.desktop$",
+    "^io\\.github\\.kukuruzka165\\.materialgram$",
+    "^wev$",
+]
+default_scrolling_extent_px = 460
+
+# Full-width apps
+[[window_rule]]
+match.app_id = [
+    "zen",
+    "jetbrains-studio",
+    ".*zen_browser.*",
+    ".*zed.*",
+]
+default_floating = false
+default_scrolling_extent = 1.0
+
+# Override for "Zed — Settings" (replaces niri's exclude title="Zed — Settings")
+[[window_rule]]
+match.app_id = ".*zed.*"
+match.title = "Zed — Settings"
+default_scrolling_extent = 0.66667
+
+# Alacritty
+[[window_rule]]
+match.app_id = "^Alacritty$"
+default_floating = false
+default_scrolling_extent = 0.70
+
+# Transparent floating windows (split into two rules to preserve OR semantics)
+[[window_rule]]
+match.app_id = "Hoppscotch-agent"
+opacity = 0.80
+default_floating = true
+default_focused = false
+default_position = { x = 40, y = 40, anchor = "top_right" }
+border_color_focused = "#00000000"
+border_color_unfocused = "#00000000"
+
+[[window_rule]]
+match.app_id = "steam_app.*"
+match.title = "^$"
+opacity = 0.80
+default_floating = true
+default_focused = false
+default_position = { x = 40, y = 40, anchor = "top_right" }
+border_color_focused = "#00000000"
+border_color_unfocused = "#00000000"
+
+# Blur the background behind pop-up menus (except Zen Browser)
+[[window_rule]]
+blur_popups = true
+
+[[window_rule]]
+match.app_id = [
+    "zen",
+    ".*zen_browser.*",
+]
+blur_popups = false
+
+# Block out sensitive windows from capture/screencasts (split by app_id vs title for OR)
+[[window_rule]]
+match.app_id = [
+    "org\\.telegram\\.desktop",
+    "com\\.github\\.IsmaelMartinez\\.teams_for_linux",
+    "io\\.github\\.kukuruzka165\\.materialgram",
+    "com\\.slack\\.Slack",
+]
+block_capture = true
+border_color_focused = "#d20f39ff"
+border_color_unfocused = "#000000ff"
+
+[[window_rule]]
+match.title = [
+    ".*Bitwarden Password Manager.*",
+    ".*Microsoft Teams.*",
+    ".*WhatsApp.*",
+    ".*Slack.*",
+]
+block_capture = true
+border_color_focused = "#d20f39ff"
+border_color_unfocused = "#000000ff"
+
+# Draw transparent blurred windows
+[[window_rule]]
+match.app_id = "^wev$"
+opacity = 0.0
+blur = true
+blur_optimized = true
+
+# File picker
+[[window_rule]]
+match.app_id = "^io\\.github\\.anuzdhk\\.Tuck\\.Portal$"
+opacity = 0.85
+default_floating = true
+blur = true
+blur_optimized = false
+
+# Fixed-width narrow windows (closest equivalent to niri min-width/max-width 464)
+[[window_rule]]
+match.app_id = [
+    "scrcpy",
+    "nankill\\.xyz\\.glassymusic\\.mod",
+]
+default_scrolling_extent_px = 464
+
+[[window_rule]]
+match.title = ".*Extension.*Bitwarden.*"
+default_scrolling_extent_px = 464
+
+# PixelKit Color Picker
+[[window_rule]]
+match.app_id = "io\\.github\\.Kuucheen\\.PixelKit"
+default_floating = true
+opacity = 0.1
+
+[[window_rule]]
+match.title = "Color Picker — PixelKit"
+default_floating = true
+opacity = 0.1
+
+# ==============================================================================
+# Layer rules
+
+# Noctalia notifications: live blur behind surface
+[[layer_rule]]
+match.namespace = [
+    "noctalia-notifications.*",
+    "noctalia-notification",
+]
+blur = false
+# block_capture = true
+blur_optimized = false
+
+# Noctalia bar / backdrop / launcher / osd: no blur
+[[layer_rule]]
+match.namespace = [
+    "noctalia-bar-.*",
+    "noctalia-back.*",
+    "noctalia-lau.*",
+    "noctalia-osd",
+]
+blur = false
+blur_optimized = false

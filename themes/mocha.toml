@@ -1,0 +1,9 @@
+# Catppuccin Mocha theme (migrated from niri/themes/mocha.kdl)
+
+[colors.overview]
+# background_tint = "#11111bff" # crust
+background_tint = "#00000000"   # transparent (noctalia blur)
+
+[colors.border]
+focused = "#a6e3a1ff"   # green
+unfocused = "#cdd6f4ff" # text / surface2

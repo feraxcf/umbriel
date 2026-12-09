@@ -1,0 +1,20 @@
+# Animations configuration (migrated from niri/animations.kdl)
+# Adapted from https://github.com/XansiVA/nirimation & ItsLemmy
+
+[effects.preset.fall_and_rotate]
+kind = "animation"
+shader = "effects/fall_and_rotate/shader.glsl"
+
+[animation.workspaces]
+enabled = true
+curve = "spring:0.85,700"
+
+[animation.windows_move]
+enabled = true
+curve = "spring:0.85,700"
+
+[animation.windows_out]
+enabled = true
+duration_ms = 230
+curve = "linear"
+effect = "fall_and_rotate"

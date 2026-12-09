@@ -1,0 +1,5 @@
+# Switch / lid events
+
+[events]
+lid_close = "noctalia msg session lock-and-suspend"
+# lid_open = "sleep 0.1 && ydotool key 28"

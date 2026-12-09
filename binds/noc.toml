@@ -1,0 +1,33 @@
+# Noctalia shell keybinds (migrated from niri/binds/noc.kdl + existing umbriel/config.toml)
+
+[keybinds]
+# Modifier-only launcher bind (from existing umbriel config)
+"Mod" = "spawn noctalia msg panel-toggle launcher"
+
+# Restart Noctalia
+"Mod+Alt+Shift+R" = { action = "spawn pkill -9 noctalia; noctalia", repeat = false }
+
+# Brightness controls
+"XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up '*' 0.01", allow_when_locked = true }
+"XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down '*' 0.01", allow_when_locked = true }
+"Shift+XF86MonBrightnessUp" = { action = "spawn noctalia msg brightness-up '*' 0.1", allow_when_locked = true }
+"Shift+XF86MonBrightnessDown" = { action = "spawn noctalia msg brightness-down '*' 0.1", allow_when_locked = true }
+
+"Mod+P" = "spawn noctalia msg brightness-up '*' 0.1"
+"Mod+O" = "spawn noctalia msg brightness-down '*' 0.1"
+"Mod+XF86AudioRaiseVolume" = "spawn noctalia msg brightness-up '*' 0.01"
+"Mod+XF86AudioLowerVolume" = "spawn noctalia msg brightness-down '*' 0.01"
+
+# Panels & session
+"Mod+D" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+Space" = { action = "spawn noctalia msg panel-toggle launcher", repeat = false }
+"Mod+V" = { action = "spawn noctalia msg panel-toggle clipboard", repeat = false }
+"Mod+L" = { action = "spawn noctalia msg session lock", repeat = false }
+
+"Mod+Period" = { action = "spawn noctalia msg panel-toggle control-center", repeat = false }
+"Mod+Comma" = { action = "spawn noctalia msg settings-toggle", repeat = false }
+
+"Mod+Apostrophe" = { action = "spawn noctalia msg panel-toggle launcher '/zed '", repeat = false }
+"Mod+Escape" = { action = "spawn ~/.config/umbriel/scripts/noctalia/overlay-top-bar.sh", repeat = false }
+
+"Mod+Insert" = { action = "spawn noctalia msg dpms-off", allow_when_locked = true, repeat = false }

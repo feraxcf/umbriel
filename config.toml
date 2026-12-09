@@ -1,0 +1,36 @@
+# Umbriel modular configuration (migrated from niri)
+
+[include]
+files = [
+    # Workspaces
+    "workspaces.toml",
+
+    # Base preferences, layout, cursor, overview, autostart
+    "base.toml",
+
+    # Displays / outputs
+    "displays.toml",
+
+    # Window & layer rules
+    "windows.toml",
+
+    # Recent windows / window switcher binds
+    "recent.toml",
+
+    # Lid / switch events
+    "events.toml",
+
+    # Active theme (mocha / latte)
+    "theme.toml",
+
+    # Animations & custom shaders
+    "animations.toml",
+
+    # Keybinds (applied in order: later files override earlier ones)
+    "binds/base.toml",
+    "binds/self.toml",
+    "binds/noc.toml",
+]
+
+[include.optional]
+files = ["noctalia.toml"]

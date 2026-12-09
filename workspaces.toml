@@ -1,0 +1,19 @@
+# Workspaces configuration
+
+[workspaces]
+empty_above = true
+
+# Uncomment to create a persistent named "chat" workspace
+# (in Umbriel, default_workspace by name requires the workspace to exist)
+# [[workspace]]
+# name = "chat"
+# output = "DP-1"
+
+[[window_rule]]
+match.app_id = [
+    "^org\\.telegram\\.desktop$",
+    "^io\\.github\\.kukuruzka165\\.materialgram$",
+    "^com\\.github\\.IsmaelMartinez\\.teams_for_linux$",
+    "^com\\.slack\\.Slack$",
+]
+default_workspace = "chat"
