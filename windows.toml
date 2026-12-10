@@ -148,7 +148,7 @@ match.namespace = [
     "noctalia-notification",
 ]
 blur = false
-# block_capture = true
+block_capture = true
 blur_optimized = false
 
 # Noctalia bar / backdrop / launcher / osd: no blur
