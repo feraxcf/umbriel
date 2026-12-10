@@ -59,3 +59,8 @@
 
 "Mod+Shift+S" = { action = "spawn noctalia msg screenshot-region", repeat = false }
 "Mod+G" = "window-set-primary-extent 0.666"
+
+# Zoom (follows cursor)
+"Mod+Alt+WheelUp" = "zoom-out"
+"Mod+Alt+WheelDown" = "zoom-in"
+"Mod+Alt+0" = { action = "zoom-reset", repeat = false }
