@@ -3,7 +3,7 @@ vec4 animation(vec2 uv) {
   float progress = umbriel_clamped_progress * umbriel_clamped_progress;
   vec2 coords = (uv - vec2(0.5, 1.0)) * umbriel_size;
   coords.y -= progress * 1440.0;
-  float random = (umbriel_random_seed - 0.5) / 2.0;
+  float random = (umbriel_random_seed.x - 0.5) / 2.0;
   random = sign(random) - random;
   float max_angle = 0.5 * random;
   float angle = progress * max_angle;
